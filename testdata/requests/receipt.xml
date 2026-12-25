@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmlnyugtacreate xmlns="http://www.szamlazz.hu/xmlnyugtacreate" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.szamlazz.hu/szamla/xmlnyugtacreate http://www.szamlazz.hu/szamla/docs/xsds/nyugtacreate/xmlnyugtacreate.xsd">
+  <beallitasok>
+    <szamlaagentkulcs><![CDATA[test-api-key]]></szamlaagentkulcs>
+    <pdfLetoltes><![CDATA[true]]></pdfLetoltes>
+  </beallitasok>
+  <fejlec>
+    <hivasAzonosito><![CDATA[CALL-1]]></hivasAzonosito>
+    <elotag><![CDATA[NYGTA]]></elotag>
+    <fizmod><![CDATA[készpénz]]></fizmod>
+    <penznem><![CDATA[EUR]]></penznem>
+    <devizaarf><![CDATA[385.5]]></devizaarf>
+    <devizabank><![CDATA[MNB]]></devizabank>
+    <megjegyzes><![CDATA[Nyugta megjegyzés]]></megjegyzes>
+    <pdfSablon><![CDATA[A]]></pdfSablon>
+    <fokonyvVevo><![CDATA[B-1]]></fokonyvVevo>
+    <rendelesSzam><![CDATA[ORDER-1]]></rendelesSzam>
+  </fejlec>
+  <tetelek>
+    <tetel>
+      <megnevezes><![CDATA[Termék]]></megnevezes>
+      <azonosito><![CDATA[SKU-1]]></azonosito>
+      <mennyiseg><![CDATA[2]]></mennyiseg>
+      <mennyisegiEgyseg><![CDATA[db]]></mennyisegiEgyseg>
+      <nettoEgysegar><![CDATA[10000]]></nettoEgysegar>
+      <afakulcs><![CDATA[27]]></afakulcs>
+      <netto><![CDATA[20000]]></netto>
+      <afa><![CDATA[5400]]></afa>
+      <brutto><![CDATA[25400]]></brutto>
+      <megjegyzes><![CDATA[Tétel megjegyzés]]></megjegyzes>
+      <fokonyv>
+        <arbevetel><![CDATA[911]]></arbevetel>
+        <afa><![CDATA[467]]></afa>
+      </fokonyv>
+      <torloKod><![CDATA[3]]></torloKod>
+    </tetel>
+    <tetel>
+      <megnevezes><![CDATA[Szolgáltatás]]></megnevezes>
+      <mennyiseg><![CDATA[1.5]]></mennyiseg>
+      <mennyisegiEgyseg><![CDATA[óra]]></mennyisegiEgyseg>
+      <nettoEgysegar><![CDATA[99.99]]></nettoEgysegar>
+      <afakulcs><![CDATA[AAM]]></afakulcs>
+      <netto><![CDATA[149.99]]></netto>
+      <afa><![CDATA[0]]></afa>
+      <brutto><![CDATA[149.99]]></brutto>
+    </tetel>
+  </tetelek>
+  <kifizetesek>
+    <kifizetes>
+      <fizetoeszkoz><![CDATA[készpénz]]></fizetoeszkoz>
+      <osszeg><![CDATA[20000.00]]></osszeg>
+      <leiras><![CDATA[Készpénzben]]></leiras>
+    </kifizetes>
+    <kifizetes>
+      <fizetoeszkoz><![CDATA[bankkártya]]></fizetoeszkoz>
+      <osszeg><![CDATA[5549.99]]></osszeg>
+    </kifizetes>
+  </kifizetesek>
+</xmlnyugtacreate>

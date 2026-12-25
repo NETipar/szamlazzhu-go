@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmlszamla xmlns="http://www.szamlazz.hu/xmlszamla" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.szamlazz.hu/szamla/xmlszamla http://www.szamlazz.hu/szamla/docs/xsds/agent/xmlszamla.xsd">
+  <beallitasok>
+    <szamlaagentkulcs><![CDATA[test-api-key]]></szamlaagentkulcs>
+    <eszamla><![CDATA[true]]></eszamla>
+    <szamlaLetoltes><![CDATA[true]]></szamlaLetoltes>
+    <szamlaLetoltesPld><![CDATA[1]]></szamlaLetoltesPld>
+    <valaszVerzio><![CDATA[1]]></valaszVerzio>
+    <aggregator/>
+  </beallitasok>
+  <fejlec>
+    <keltDatum><![CDATA[2026-02-09]]></keltDatum>
+    <teljesitesDatum><![CDATA[2026-02-09]]></teljesitesDatum>
+    <fizetesiHataridoDatum><![CDATA[2026-02-17]]></fizetesiHataridoDatum>
+    <fizmod><![CDATA[átutalás]]></fizmod>
+    <penznem><![CDATA[HUF]]></penznem>
+    <szamlaNyelve><![CDATA[hu]]></szamlaNyelve>
+    <eusAfa><![CDATA[false]]></eusAfa>
+  </fejlec>
+  <elado/>
+  <vevo>
+    <nev><![CDATA[Vevő Kft.]]></nev>
+    <orszag/>
+    <irsz><![CDATA[1011]]></irsz>
+    <telepules><![CDATA[Budapest]]></telepules>
+    <cim><![CDATA[Fő utca 1.]]></cim>
+  </vevo>
+  <fuvarlevel>
+    <uticel><![CDATA[Debrecen]]></uticel>
+    <futarSzolgalat><![CDATA[Sprinter]]></futarSzolgalat>
+    <vonalkod><![CDATA[3456789012]]></vonalkod>
+    <megjegyzes><![CDATA[Reggel]]></megjegyzes>
+    <sprinter>
+      <azonosito><![CDATA[SPR-1]]></azonosito>
+      <feladokod><![CDATA[FELADO-1]]></feladokod>
+      <iranykod><![CDATA[4000]]></iranykod>
+      <csomagszam><![CDATA[2]]></csomagszam>
+      <vonalkodPostfix><![CDATA[002]]></vonalkodPostfix>
+      <szallitasiIdo><![CDATA[1 nap]]></szallitasiIdo>
+    </sprinter>
+  </fuvarlevel>
+  <tetelek>
+    <tetel>
+      <megnevezes><![CDATA[Tanácsadás]]></megnevezes>
+      <mennyiseg><![CDATA[1]]></mennyiseg>
+      <mennyisegiEgyseg><![CDATA[óra]]></mennyisegiEgyseg>
+      <nettoEgysegar><![CDATA[10000]]></nettoEgysegar>
+      <afakulcs><![CDATA[27]]></afakulcs>
+      <nettoErtek><![CDATA[10000]]></nettoErtek>
+      <afaErtek><![CDATA[2700]]></afaErtek>
+      <bruttoErtek><![CDATA[12700]]></bruttoErtek>
+    </tetel>
+  </tetelek>
+</xmlszamla>

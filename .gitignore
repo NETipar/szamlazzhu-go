@@ -1,0 +1,8 @@
+.DS_Store
+.env
+.idea/
+*.test
+*.out
+go.work
+go.work.sum
+/storage/

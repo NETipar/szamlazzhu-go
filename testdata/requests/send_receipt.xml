@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmlnyugtasend xmlns="http://www.szamlazz.hu/xmlnyugtasend" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.szamlazz.hu/szamla/xmlnyugtasend http://www.szamlazz.hu/szamla/docs/xsds/nyugtasend/xmlnyugtasend.xsd">
+  <beallitasok>
+    <szamlaagentkulcs><![CDATA[test-api-key]]></szamlaagentkulcs>
+  </beallitasok>
+  <fejlec>
+    <nyugtaszam><![CDATA[NYGTA-2026-001]]></nyugtaszam>
+  </fejlec>
+  <emailKuldes>
+    <email><![CDATA[vevo@example.com]]></email>
+    <emailReplyto><![CDATA[szamla@example.com]]></emailReplyto>
+    <emailTargy><![CDATA[Nyugta értesítő]]></emailTargy>
+    <emailSzoveg><![CDATA[Köszönjük a vásárlást!]]></emailSzoveg>
+  </emailKuldes>
+</xmlnyugtasend>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmlszamlast xmlns="http://www.szamlazz.hu/xmlszamlast" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.szamlazz.hu/szamla/xmlszamlast http://www.szamlazz.hu/szamla/docs/xsds/agentst/xmlszamlast.xsd">
+  <beallitasok>
+    <szamlaagentkulcs><![CDATA[test-api-key]]></szamlaagentkulcs>
+    <eszamla><![CDATA[true]]></eszamla>
+    <szamlaLetoltes><![CDATA[false]]></szamlaLetoltes>
+    <szamlaLetoltesPld><![CDATA[1]]></szamlaLetoltesPld>
+    <aggregator><![CDATA[WooCommerce]]></aggregator>
+    <valaszVerzio><![CDATA[2]]></valaszVerzio>
+  </beallitasok>
+  <fejlec>
+    <szamlaszam><![CDATA[E-TESZT-2026-001]]></szamlaszam>
+    <keltDatum><![CDATA[2026-02-09]]></keltDatum>
+    <teljesitesDatum><![CDATA[2026-02-09]]></teljesitesDatum>
+    <megjegyzes><![CDATA[Sztornó megjegyzés]]></megjegyzes>
+    <tipus><![CDATA[SS]]></tipus>
+    <szamlaSablon><![CDATA[SzlaNoEnv]]></szamlaSablon>
+  </fejlec>
+</xmlszamlast>

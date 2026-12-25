@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmlszamlast xmlns="http://www.szamlazz.hu/xmlszamlast" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.szamlazz.hu/szamla/xmlszamlast http://www.szamlazz.hu/szamla/docs/xsds/agentst/xmlszamlast.xsd">
+  <beallitasok>
+    <szamlaagentkulcs><![CDATA[test-api-key]]></szamlaagentkulcs>
+    <eszamla><![CDATA[true]]></eszamla>
+    <szamlaLetoltes><![CDATA[true]]></szamlaLetoltes>
+    <szamlaLetoltesPld><![CDATA[1]]></szamlaLetoltesPld>
+    <aggregator/>
+    <valaszVerzio><![CDATA[1]]></valaszVerzio>
+  </beallitasok>
+  <fejlec>
+    <szamlaszam/>
+    <tipus><![CDATA[SS]]></tipus>
+  </fejlec>
+</xmlszamlast>

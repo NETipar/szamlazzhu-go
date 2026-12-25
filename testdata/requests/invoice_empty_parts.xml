@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmlszamla xmlns="http://www.szamlazz.hu/xmlszamla" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.szamlazz.hu/szamla/xmlszamla http://www.szamlazz.hu/szamla/docs/xsds/agent/xmlszamla.xsd">
+  <beallitasok>
+    <szamlaagentkulcs><![CDATA[test-api-key]]></szamlaagentkulcs>
+    <eszamla><![CDATA[true]]></eszamla>
+    <szamlaLetoltes><![CDATA[true]]></szamlaLetoltes>
+    <szamlaLetoltesPld><![CDATA[1]]></szamlaLetoltesPld>
+    <valaszVerzio><![CDATA[1]]></valaszVerzio>
+    <aggregator/>
+  </beallitasok>
+  <fejlec>
+    <eusAfa><![CDATA[false]]></eusAfa>
+  </fejlec>
+  <elado/>
+  <vevo>
+    <nev/>
+    <orszag/>
+    <irsz/>
+    <telepules/>
+    <cim/>
+  </vevo>
+  <tetelek>
+    <tetel>
+      <megnevezes/>
+      <mennyiseg/>
+      <mennyisegiEgyseg/>
+      <nettoEgysegar/>
+      <afakulcs/>
+      <nettoErtek/>
+      <afaErtek/>
+      <bruttoErtek/>
+    </tetel>
+  </tetelek>
+</xmlszamla>

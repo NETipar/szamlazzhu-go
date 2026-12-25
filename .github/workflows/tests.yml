@@ -1,0 +1,110 @@
+name: tests
+
+on:
+  push:
+    branches:
+      - main
+      - '*.x'
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  # The analysers must be built with the Go version the module needs, or they cannot read it.
+  GOTOOLCHAIN: local
+
+jobs:
+  tests:
+    runs-on: ${{ matrix.os }}
+
+    strategy:
+      # Let both lanes report, so a break shows whether it is platform-specific.
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+
+    name: tests - ${{ matrix.os }}
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Setup Go
+        uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version: 1.27.x
+
+      - name: Test Suite
+        run: go test -race ./...
+
+  quality:
+    runs-on: ubuntu-latest
+
+    name: quality
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Setup Go
+        uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version: 1.27.x
+
+      - name: Module files
+        run: go mod tidy -diff && go mod verify
+
+      - name: Formatting
+        run: test -z "$(gofmt -l . | tee /dev/stderr)"
+
+      - name: Vet
+        run: go vet ./...
+
+      - name: Staticcheck
+        run: go run honnef.co/go/tools/cmd/staticcheck@2026.2.2 ./...
+
+      - name: Known vulnerabilities
+        run: go run golang.org/x/vuln/cmd/govulncheck@v1.9.0 ./...
+
+  # An application may run a newer Laravel Go than the one the module requires.
+  latest-laravel:
+    runs-on: ubuntu-latest
+
+    name: latest Laravel Go
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Setup Go
+        uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version: 1.27.x
+
+      - name: Upgrade Laravel Go
+        run: go get go.laravel.com@latest && go mod tidy && go list -m go.laravel.com
+
+      - name: Test Suite
+        run: go vet ./... && go test ./...
+
+  fixtures:
+    runs-on: ubuntu-latest
+
+    name: request fixtures - published XSDs
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Install xmllint
+        run: sudo apt-get update && sudo apt-get install --yes libxml2-utils
+
+      # The tests compare the port's requests with these fixtures; this checks the fixtures
+      # themselves against the schemas szamlazz.hu publishes.
+      - name: Validate the request fixtures
+        run: testdata/validate.sh

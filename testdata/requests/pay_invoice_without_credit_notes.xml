@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmlszamlakifiz xmlns="http://www.szamlazz.hu/xmlszamlakifiz" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.szamlazz.hu/szamla/xmlszamlakifiz http://www.szamlazz.hu/szamla/docs/xsds/agentkifiz/xmlszamlakifiz.xsd">
+  <beallitasok>
+    <szamlaagentkulcs><![CDATA[test-api-key]]></szamlaagentkulcs>
+    <szamlaszam><![CDATA[E-TESZT-2026-001]]></szamlaszam>
+    <additiv><![CDATA[true]]></additiv>
+    <aggregator/>
+    <valaszVerzio><![CDATA[1]]></valaszVerzio>
+  </beallitasok>
+</xmlszamlakifiz>
