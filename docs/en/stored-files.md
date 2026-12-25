@@ -71,7 +71,7 @@ On a host whose local disk does not outlive a deployment, keep the files on an o
 
 ## When a file cannot be stored
 
-Storing a file never fails a request. By the time the client stores a PDF, the document exists at szamlazz.hu, and your application needs its number whatever happens to the file. So when the disk cannot be written:
+Storing a file never fails a request. By the time the client stores a PDF, the document exists at szamlazz.hu, and your application needs its number whatever happens to the file. So when the disk cannot be written, or the document's number is not a plain file name:
 
 - the request succeeds, and the answer holds the document's number and its PDF,
 - `StoredPDF` is empty,

@@ -71,7 +71,7 @@ Olyan környezetben, ahol a helyi lemez nem éli túl a telepítést, tartsd a f
 
 ## Ha egy fájl nem tárolható
 
-A fájl mentése soha nem buktat el egy kérést. Mire a kliens eltárolná a PDF-et, a bizonylat már létezik a szamlazz.hu-n, és az alkalmazásodnak kell a száma, bármi történik is a fájllal. Ezért ha a lemez nem írható:
+A fájl mentése soha nem buktat el egy kérést. Mire a kliens eltárolná a PDF-et, a bizonylat már létezik a szamlazz.hu-n, és az alkalmazásodnak kell a száma, bármi történik is a fájllal. Ezért ha a lemez nem írható, vagy a bizonylat száma nem használható fájlnévként:
 
 - a kérés sikeres, a válasz tartalmazza a bizonylat számát és a PDF-jét,
 - a `StoredPDF` üres,

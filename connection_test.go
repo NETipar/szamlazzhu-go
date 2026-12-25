@@ -145,6 +145,29 @@ func TestARequestIsNeverRepeatedEvenWhenTheApplicationRetries(t *testing.T) {
 	}
 }
 
+// A redirect would send the document, and the API key in it, a second time, and
+// to whatever address the answer names.
+func TestARedirectIsNotFollowed(t *testing.T) {
+	t.Parallel()
+
+	for _, status := range []int{http.StatusMovedPermanently, http.StatusFound, http.StatusTemporaryRedirect, http.StatusPermanentRedirect} {
+		t.Run(http.StatusText(status), func(t *testing.T) {
+			t.Parallel()
+
+			app := newApp(t)
+			agent := httpclienttest.New(app).
+				Respond("www.szamlazz.hu/*", httpclienttest.Text("Moved").WithStatus(status).WithHeader("Location", "https://elsewhere.example.test/szamla/")).
+				Respond("elsewhere.example.test/*", created())
+			_, err := szamlazzhu.From(app.Context()).GenerateInvoice(app.Context(), szamlazzhu.Invoice{})
+
+			if !errors.Is(err, szamlazzhu.ErrInvalidResponse) {
+				t.Errorf("got the error %v, want ErrInvalidResponse", err)
+			}
+			agent.AssertSentCount(1)
+		})
+	}
+}
+
 func TestTheHeadersOfTheSettingsGoWithEveryRequest(t *testing.T) {
 	t.Parallel()
 

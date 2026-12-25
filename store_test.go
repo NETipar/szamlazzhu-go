@@ -111,7 +111,7 @@ func TestAPDFThatCannotBeStoredDoesNotFailTheRequest(t *testing.T) {
 	t.Parallel()
 
 	app := newStoringApp(t)
-	fakeAgent(app, httpclienttest.NewSequence(created(), created().WithHeader("szlahu_szamlaszam", "../../escaped")))
+	fakeAgent(app, created())
 
 	// A client from NewClient has not been checked for its disk.
 	cfg := szamlazzhu.From(app.Context()).Config()
@@ -120,12 +120,29 @@ func TestAPDFThatCannotBeStoredDoesNotFailTheRequest(t *testing.T) {
 	assertEqual(t, "the number", invoice.Number, "E-TESZT-2026-001")
 	assertEqual(t, "the PDF", string(invoice.PDF), pdf)
 	assertEqual(t, "the stored path", invoice.StoredPDF, "")
+}
 
-	// A number is szamlazz.hu's to choose, and must not name a file outside the
-	// directory.
-	cfg.StorageDisk, cfg.StoragePDFPath = "", ""
-	invoice = must(must(szamlazzhu.NewClient(cfg))(t).GenerateInvoice(app.Context(), szamlazzhu.Invoice{}))(t)
-	assertEqual(t, "the stored path", invoice.StoredPDF, "")
+// A number comes from outside the application, so it must not name a file outside
+// the directory of the PDFs, where it could overwrite another one.
+func TestANumberNeverNamesAFileOutsideTheDirectory(t *testing.T) {
+	t.Parallel()
+
+	for _, number := range []string{"../../escaped", "../escaped", "/escaped", "nested/escaped", `..\escaped`} {
+		t.Run(number, func(t *testing.T) {
+			t.Parallel()
+
+			app := newStoringApp(t)
+			fakeAgent(app, created().WithHeader("szlahu_szamlaszam", number))
+			invoice := must(szamlazzhu.From(app.Context()).GenerateInvoice(app.Context(), szamlazzhu.Invoice{}))(t)
+
+			assertEqual(t, "the number", invoice.Number, number)
+			assertEqual(t, "the PDF", string(invoice.PDF), pdf)
+			assertEqual(t, "the stored path", invoice.StoredPDF, "")
+			for file, err := range app.Disk("local").AllFiles(app.Context(), "") {
+				t.Errorf("the client stored %q (%v)", file, err)
+			}
+		})
+	}
 }
 
 // moment is when the tests about stored answers stop the clock. The file names

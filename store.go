@@ -8,6 +8,7 @@ import (
 	"path"
 	"slices"
 	"strings"
+	"unicode"
 
 	"go.laravel.com/config"
 	"go.laravel.com/date"
@@ -43,6 +44,13 @@ func newStore(cfg Config) store {
 // store it.
 func (s store) pdf(ctx context.Context, number string, pdf []byte) string {
 	if !s.savePDF || number == "" || len(pdf) == 0 {
+		return ""
+	}
+	// The number comes from the answer, and must not name a file outside the
+	// directory, where it could overwrite another one.
+	if strings.ContainsFunc(number, func(char rune) bool { return char == '/' || char == '\\' || unicode.IsControl(char) }) {
+		slog.ErrorContext(ctx, "A PDF of szamlazz.hu couldn't be stored, because the document's number isn't a file name.", "number", number)
+
 		return ""
 	}
 	file := path.Join(s.pdfPath, number+".pdf")

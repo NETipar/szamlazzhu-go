@@ -30,7 +30,8 @@ import (
 // szamlazz.hu creates an invoice, the invoice may exist without the application
 // learning its number, so create documents in a queued job, or pass
 // context.WithoutCancel(r) in a handler. The client never repeats a request,
-// even when the application's HTTP client is set to retry.
+// even when the application's HTTP client is set to retry, and never follows a
+// redirect.
 type Client struct {
 	config  Config
 	http    *httpclient.Client
@@ -56,8 +57,10 @@ func NewClient(cfg Config) (*Client, error) {
 	cfg.Headers = maps.Clone(cfg.Headers)
 
 	// A repeated request could create a second document, so the client overrides
-	// the retries of the application's HTTP client.
+	// the retries of the application's HTTP client. A redirect would repeat the
+	// request too, and send the API key in it to another address.
 	client := httpclient.Retry(1).
+		CheckRedirect(func(*http.Request, []*http.Request) error { return http.ErrUseLastResponse }).
 		Timeout(cfg.Timeout).
 		UserAgent(userAgent()).
 		Header("charset", "UTF-8").

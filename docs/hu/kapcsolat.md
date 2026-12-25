@@ -8,7 +8,7 @@ A `SZAMLAZZHU_TIMEOUT` azt adja meg, hány másodpercig vár a kliens a válaszr
 
 Az időtúllépésre futó kérés `*ConnectionError` hibával áll meg. A szamlazz.hu ettől még megkaphatta: lásd [Kérés, amely talán megérkezett](valaszok-es-hibak.md#kérés-amely-talán-megérkezett).
 
-A kliens soha nem ismétel meg egy kérést, akkor sem, ha az alkalmazásod HTTP-kliense újrapróbálkozásra van beállítva. A megismételt kérés egy második bizonylatot hozhatna létre.
+A kliens soha nem ismétel meg egy kérést, akkor sem, ha az alkalmazásod HTTP-kliense újrapróbálkozásra van beállítva. A megismételt kérés egy második bizonylatot hozhatna létre. Átirányítást sem követ, mert azzal az API-kulcsot tartalmazó kérés egy másik címre menne: az átirányító válasz `ErrInvalidResponse` vagy `ErrEmptyResponse` hibát ad. A `SZAMLAZZHU_API_URL` ezért a végpont pontos címe legyen.
 
 ## A kérés kontextusa
 

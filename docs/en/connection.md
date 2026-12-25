@@ -8,7 +8,7 @@ The client talks to szamlazz.hu through the framework's [HTTP client](https://la
 
 A request that times out fails with a `*ConnectionError`. szamlazz.hu may have received it all the same: see [A request that may have arrived](answers-and-errors.md#a-request-that-may-have-arrived).
 
-The client never repeats a request, even when your application's HTTP client is set to retry. A repeated request could create a second document.
+The client never repeats a request, even when your application's HTTP client is set to retry. A repeated request could create a second document. It follows no redirect either, because that would send the request, with the API key in it, to another address: an answer that redirects fails with `ErrInvalidResponse` or `ErrEmptyResponse`. So let `SZAMLAZZHU_API_URL` be the exact address of the endpoint.
 
 ## The context of a request
 
