@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmltaxpayer xmlns="http://www.szamlazz.hu/xmltaxpayer" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.szamlazz.hu/szamla/xmltaxpayer http://www.szamlazz.hu/szamla/docs/xsds/taxpayer/xmltaxpayer.xsd">
+  <beallitasok>
+    <szamlaagentkulcs><![CDATA[test-api-key]]></szamlaagentkulcs>
+  </beallitasok>
+  <torzsszam><![CDATA[12345678]]></torzsszam>
+</xmltaxpayer>

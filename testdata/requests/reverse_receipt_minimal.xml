@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmlnyugtast xmlns="http://www.szamlazz.hu/xmlnyugtast" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.szamlazz.hu/szamla/xmlnyugtast http://www.szamlazz.hu/szamla/docs/xsds/nyugtast/xmlnyugtast.xsd">
+  <beallitasok>
+    <szamlaagentkulcs><![CDATA[test-api-key]]></szamlaagentkulcs>
+    <pdfLetoltes><![CDATA[true]]></pdfLetoltes>
+  </beallitasok>
+  <fejlec>
+    <nyugtaszam><![CDATA[NYGTA-2026-001]]></nyugtaszam>
+  </fejlec>
+</xmlnyugtast>

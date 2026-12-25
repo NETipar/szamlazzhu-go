@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmlszamladbkdel xmlns="http://www.szamlazz.hu/xmlszamladbkdel" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.szamlazz.hu/szamla/xmlszamladbkdel http://www.szamlazz.hu/szamla/docs/xsds/dijbekerodel/xmlszamladbkdel.xsd">
+  <beallitasok>
+    <szamlaagentkulcs><![CDATA[test-api-key]]></szamlaagentkulcs>
+  </beallitasok>
+  <fejlec>
+    <rendelesszam><![CDATA[ORDER-1]]></rendelesszam>
+  </fejlec>
+</xmlszamladbkdel>

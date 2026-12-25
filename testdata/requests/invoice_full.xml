@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmlszamla xmlns="http://www.szamlazz.hu/xmlszamla" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.szamlazz.hu/szamla/xmlszamla http://www.szamlazz.hu/szamla/docs/xsds/agent/xmlszamla.xsd">
+  <beallitasok>
+    <szamlaagentkulcs><![CDATA[test-api-key]]></szamlaagentkulcs>
+    <eszamla><![CDATA[true]]></eszamla>
+    <szamlaLetoltes><![CDATA[true]]></szamlaLetoltes>
+    <szamlaLetoltesPld><![CDATA[1]]></szamlaLetoltesPld>
+    <valaszVerzio><![CDATA[1]]></valaszVerzio>
+    <aggregator/>
+  </beallitasok>
+  <fejlec>
+    <keltDatum><![CDATA[2026-02-09]]></keltDatum>
+    <teljesitesDatum><![CDATA[2026-02-10]]></teljesitesDatum>
+    <fizetesiHataridoDatum><![CDATA[2026-02-17]]></fizetesiHataridoDatum>
+    <fizmod><![CDATA[átutalás]]></fizmod>
+    <penznem><![CDATA[EUR]]></penznem>
+    <szamlaNyelve><![CDATA[en]]></szamlaNyelve>
+    <megjegyzes><![CDATA[Megjegyzés & <jel> "idézet"]]></megjegyzes>
+    <arfolyamBank><![CDATA[MNB]]></arfolyamBank>
+    <arfolyam><![CDATA[385.5]]></arfolyam>
+    <rendelesSzam><![CDATA[ORDER-1]]></rendelesSzam>
+    <dijbekeroSzamlaszam><![CDATA[D-TESZT-1]]></dijbekeroSzamlaszam>
+    <logoExtra><![CDATA[logo.png]]></logoExtra>
+    <szamlaszamElotag><![CDATA[TESZT]]></szamlaszamElotag>
+    <fizetendoKorrekcio><![CDATA[-5]]></fizetendoKorrekcio>
+    <fizetve><![CDATA[true]]></fizetve>
+    <eusAfa><![CDATA[true]]></eusAfa>
+    <szamlaSablon><![CDATA[SzlaNoEnv]]></szamlaSablon>
+    <elonezetpdf><![CDATA[true]]></elonezetpdf>
+    <simpleItems><![CDATA[true]]></simpleItems>
+  </fejlec>
+  <elado>
+    <bank><![CDATA[OTP Bank]]></bank>
+    <bankszamlaszam><![CDATA[11111111-22222222-33333333]]></bankszamlaszam>
+    <emailReplyto><![CDATA[szamla@example.com]]></emailReplyto>
+    <emailTargy><![CDATA[Számla értesítő]]></emailTargy>
+    <emailSzoveg><![CDATA[Köszönjük a vásárlást!]]></emailSzoveg>
+    <alairoNeve><![CDATA[Eladó Elek]]></alairoNeve>
+  </elado>
+  <vevo>
+    <nev><![CDATA[Vevő Kft.]]></nev>
+    <orszag><![CDATA[Magyarország]]></orszag>
+    <irsz><![CDATA[1011]]></irsz>
+    <telepules><![CDATA[Budapest]]></telepules>
+    <cim><![CDATA[Fő utca 1.]]></cim>
+    <email><![CDATA[vevo@example.com]]></email>
+    <sendEmail><![CDATA[true]]></sendEmail>
+    <adoalany><![CDATA[1]]></adoalany>
+    <adoszam><![CDATA[12345678-1-42]]></adoszam>
+    <csoportazonosito><![CDATA[17780000-5-44]]></csoportazonosito>
+    <adoszamEU><![CDATA[HU12345678]]></adoszamEU>
+    <postazasiNev><![CDATA[Vevő Kft. iroda]]></postazasiNev>
+    <postazasiOrszag><![CDATA[Magyarország]]></postazasiOrszag>
+    <postazasiIrsz><![CDATA[1022]]></postazasiIrsz>
+    <postazasiTelepules><![CDATA[Budapest]]></postazasiTelepules>
+    <postazasiCim><![CDATA[Posta utca 2.]]></postazasiCim>
+    <vevoFokonyv>
+      <konyvelesDatum><![CDATA[2026-02-09]]></konyvelesDatum>
+      <vevoAzonosito><![CDATA[B-1]]></vevoAzonosito>
+      <vevoFokonyviSzam><![CDATA[311]]></vevoFokonyviSzam>
+      <folyamatosTelj><![CDATA[true]]></folyamatosTelj>
+      <elszDatumTol><![CDATA[2026-02-01]]></elszDatumTol>
+      <elszDatumIg><![CDATA[2026-02-28]]></elszDatumIg>
+    </vevoFokonyv>
+    <azonosito><![CDATA[CUST-1]]></azonosito>
+    <alairoNeve><![CDATA[Vevő Vilma]]></alairoNeve>
+    <telefonszam><![CDATA[+36 1 234 5678]]></telefonszam>
+    <megjegyzes><![CDATA[Vevő megjegyzés]]></megjegyzes>
+  </vevo>
+  <tetelek>
+    <tetel>
+      <megnevezes><![CDATA[Termék]]></megnevezes>
+      <azonosito><![CDATA[SKU-1]]></azonosito>
+      <mennyiseg><![CDATA[2]]></mennyiseg>
+      <mennyisegiEgyseg><![CDATA[db]]></mennyisegiEgyseg>
+      <nettoEgysegar><![CDATA[10000]]></nettoEgysegar>
+      <afakulcs><![CDATA[27]]></afakulcs>
+      <nettoErtek><![CDATA[20000]]></nettoErtek>
+      <afaErtek><![CDATA[5400]]></afaErtek>
+      <bruttoErtek><![CDATA[25400]]></bruttoErtek>
+      <megjegyzes><![CDATA[Tétel megjegyzés]]></megjegyzes>
+      <tetelFokonyv>
+        <gazdasagiEsem><![CDATA[ESEMENY]]></gazdasagiEsem>
+        <gazdasagiEsemAfa><![CDATA[AFA-ESEMENY]]></gazdasagiEsemAfa>
+        <arbevetelFokonyviSzam><![CDATA[911]]></arbevetelFokonyviSzam>
+        <afaFokonyviSzam><![CDATA[467]]></afaFokonyviSzam>
+        <elszDatumTol><![CDATA[2026-02-01]]></elszDatumTol>
+        <elszDatumIg><![CDATA[2026-02-28]]></elszDatumIg>
+      </tetelFokonyv>
+      <torloKod><![CDATA[3]]></torloKod>
+    </tetel>
+    <tetel>
+      <megnevezes><![CDATA[Szolgáltatás]]></megnevezes>
+      <mennyiseg><![CDATA[1.5]]></mennyiseg>
+      <mennyisegiEgyseg><![CDATA[óra]]></mennyisegiEgyseg>
+      <nettoEgysegar><![CDATA[99.99]]></nettoEgysegar>
+      <afakulcs><![CDATA[AAM]]></afakulcs>
+      <nettoErtek><![CDATA[149.99]]></nettoErtek>
+      <afaErtek><![CDATA[0]]></afaErtek>
+      <bruttoErtek><![CDATA[149.99]]></bruttoErtek>
+    </tetel>
+  </tetelek>
+</xmlszamla>

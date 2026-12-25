@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmlszamlakifiz xmlns="http://www.szamlazz.hu/xmlszamlakifiz" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.szamlazz.hu/szamla/xmlszamlakifiz http://www.szamlazz.hu/szamla/docs/xsds/agentkifiz/xmlszamlakifiz.xsd">
+  <beallitasok>
+    <szamlaagentkulcs><![CDATA[test-api-key]]></szamlaagentkulcs>
+    <szamlaszam><![CDATA[E-TESZT-2026-001]]></szamlaszam>
+    <additiv><![CDATA[false]]></additiv>
+    <aggregator><![CDATA[WooCommerce]]></aggregator>
+    <valaszVerzio><![CDATA[1]]></valaszVerzio>
+  </beallitasok>
+  <kifizetes>
+    <datum><![CDATA[2026-02-10]]></datum>
+    <jogcim><![CDATA[átutalás]]></jogcim>
+    <osszeg><![CDATA[12700.00]]></osszeg>
+  </kifizetes>
+</xmlszamlakifiz>

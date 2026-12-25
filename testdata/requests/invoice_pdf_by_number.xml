@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmlszamlapdf xmlns="http://www.szamlazz.hu/xmlszamlapdf" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.szamlazz.hu/szamla/xmlszamlapdf http://www.szamlazz.hu/szamla/docs/xsds/agentpdf/xmlszamlapdf.xsd">
+  <szamlaagentkulcs><![CDATA[test-api-key]]></szamlaagentkulcs>
+  <szamlaszam><![CDATA[E-TESZT-2026-001]]></szamlaszam>
+  <rendelesSzam/>
+  <valaszVerzio><![CDATA[1]]></valaszVerzio>
+</xmlszamlapdf>

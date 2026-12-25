@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmlnyugtacreate xmlns="http://www.szamlazz.hu/xmlnyugtacreate" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.szamlazz.hu/szamla/xmlnyugtacreate http://www.szamlazz.hu/szamla/docs/xsds/nyugtacreate/xmlnyugtacreate.xsd">
+  <beallitasok>
+    <szamlaagentkulcs><![CDATA[test-api-key]]></szamlaagentkulcs>
+    <pdfLetoltes><![CDATA[false]]></pdfLetoltes>
+  </beallitasok>
+  <fejlec>
+    <elotag><![CDATA[NYGTA]]></elotag>
+    <fizmod><![CDATA[készpénz]]></fizmod>
+    <penznem><![CDATA[HUF]]></penznem>
+  </fejlec>
+  <tetelek>
+    <tetel>
+      <megnevezes><![CDATA[Tanácsadás]]></megnevezes>
+      <mennyiseg><![CDATA[1]]></mennyiseg>
+      <mennyisegiEgyseg><![CDATA[óra]]></mennyisegiEgyseg>
+      <nettoEgysegar><![CDATA[10000]]></nettoEgysegar>
+      <afakulcs><![CDATA[27]]></afakulcs>
+      <netto><![CDATA[10000]]></netto>
+      <afa><![CDATA[2700]]></afa>
+      <brutto><![CDATA[12700]]></brutto>
+    </tetel>
+  </tetelek>
+</xmlnyugtacreate>
